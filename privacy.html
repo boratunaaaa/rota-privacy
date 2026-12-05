@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ROTA Gizlilik Politikası</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; max-width: 760px; margin: 0 auto; padding: 28px 20px 60px; color: #0f172a; line-height: 1.6; }
+  h1 { font-size: 1.6rem; } h2 { font-size: 1.15rem; margin-top: 1.8em; }
+  td, th { border: 1px solid #e2e8f0; padding: 8px; vertical-align: top; text-align: left; font-size: .92rem; }
+  table { border-collapse: collapse; width: 100%; }
+  small { color: #64748b; }
+</style>
+</head>
+<body>
+<h1>ROTA Gizlilik Politikası</h1>
+<p><small>Yürürlük tarihi: 6 Aralık 2026 · Sürüm 1.0</small></p>
+
+<p>Bu politika, ROTA (com.organicdevelopers.rotaplus) mobil uygulamasının (“Uygulama”) hangi verileri hangi amaçla işlediğini 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) kapsamında açıklar.
+Veri sorumlusu: Organic Developers — Organik Kozmetik Sanayi ve Ticaret Limited Şirketi · İletişim: developer@metime.com.tr</p>
+
+<h2>1. Hesap, kimlik bilgisi ve reklamlar</h2>
+<p>Uygulama üyelik istemez; ad, e-posta veya telefon numarası toplamaz. Sürüş güvenliğini engellemeyecek şekilde yalnızca rota planlama ekranının alt kısmında ve varış noktasına ulaşıldığında Google AdMob tarafından sunulan <strong>kişiselleştirilmemiş (NPA)</strong> reklamlar gösterilebilir.</p>
+
+<h2>2. Konum verisi</h2>
+<p>Konum izni yalnızca uygulama açıkken haritayı göstermek ve aktif navigasyon sırasında sesli yol tarifi sunmak için kullanılır. Yolculuk sonlandırıldığında konum takibi durur.</p>
+<ul>
+  <li>Haritada yerinizi göstermek, mevcut konumunuzdan rota başlatmak ve navigasyon sırasında sesli adım adım yol tarifi vermek (cihaz üzerinde hesaplanır).</li>
+  <li>Rota hesaplamak: başlangıç ve varış koordinatları rota sunucusuna gönderilir. Rotadan çıktığınızda yeni rota için o anki konumunuz ve gidiş yönünüz gönderilir.</li>
+</ul>
+<p>Uygulama yolculuk dışında arka planda konum toplamaz ve konum geçmişinizi sunucularda saklamaz.</p>
+
+<h2>3. Hangi veri nereye gider?</h2>
+<table>
+  <tr><th>Hizmet</th><th>Gönderilen veri</th><th>Amaç</th></tr>
+  <tr><td>ROTA API sunucusu</td><td>Rota başlangıç/varış koordinatları, araç tipi, arama metni</td><td>Rota hesaplama, adres arama, İBB trafik endeksi ve tarife bilgisi. İstek kayıtları (IP adresi dâhil) yalnızca güvenlik ve hata ayıklama için en fazla 30 gün tutulur.</td></tr>
+  <tr><td>OpenFreeMap (tiles.openfreemap.org)</td><td>Görüntülenen harita bölgesinin karo adresleri, IP adresi</td><td>Harita görüntüsü</td></tr>
+  <tr><td>Yedek rota sunucuları: FOSSGIS Valhalla, OSRM demo</td><td>Başlangıç/varış koordinatları, IP adresi</td><td>Yalnızca ana rota sunucusuna ulaşılamadığında</td></tr>
+  <tr><td>Photon / Komoot (photon.komoot.io)</td><td>Arama metni, yaklaşık konum, IP adresi</td><td>Adres arama</td></tr>
+  <tr><td>Google AdMob</td><td>Cihaz teknik bilgileri (kişiselleştirilmemiş reklam modu)</td><td>Planlama ekranı alt bandı ve varış sonrası reklam gösterimi (aktif sürüşte gösterilmez)</td></tr>
+</table>
+<p>İBB trafik verisi yalnızca İBB'den <em>alınır</em>; İBB'ye sizinle ilgili hiçbir veri gönderilmez.</p>
+
+<h2>4. Cihazda saklanan veriler</h2>
+<ul>
+  <li>İndirdiğiniz çevrimdışı harita bölgeleri ve önbelleğe alınan harita karoları.</li>
+  <li>Son aktif rota (en fazla 6 saat), ses tercihi, yakıt/tarife bilgisi.</li>
+</ul>
+<p>Bu veriler cihazınızdan çıkmaz; uygulamayı silerek kaldırabilirsiniz.</p>
+
+<h2>5. Haklarınız</h2>
+<p>KVKK'nın 11. maddesi kapsamındaki haklarınız için developer@metime.com.tr adresine yazabilirsiniz.</p>
+
+<h2>6. Sorumluluk notu</h2>
+<p>Rota, süre, yakıt ve geçiş ücreti değerleri tahminidir. Trafik kurallarına ve yol işaretlerine her zaman öncelik verin.</p>
+</body>
+</html>
